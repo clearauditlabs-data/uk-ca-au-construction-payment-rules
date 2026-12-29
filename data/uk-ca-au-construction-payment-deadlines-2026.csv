@@ -1,0 +1,10 @@
+region,jurisdiction,governing_act,payment_schedule_window_days,adjudication_or_lien_remedy,reference_url
+UK,England & Wales,Housing Grants Construction and Regeneration Act 1996,5,Pay Less Notice deadline + 28-day statutory adjudication (Smash and Grab) + 7-day suspension notice,https://liennoticeaudit.com/uk/
+UK,Scotland,Housing Grants Construction and Regeneration Act 1996 (Scotland),5,Statutory adjudication + 7-day notice of intention to suspend performance,https://liennoticeaudit.com/uk/
+CA,Ontario,Construction Act (Prompt Payment),28,28-day owner payment deadline + 60-day lien preservation window + statutory adjudication,https://liennoticeaudit.com/ca/
+CA,Alberta,Prompt Payment and Construction Lien Act,28,28-day payment deadline + 60-day lien registration window,https://liennoticeaudit.com/ca/
+CA,British Columbia,Builders Lien Act,45,45-day lien filing deadline from substantial completion or certificate,https://liennoticeaudit.com/ca/
+AU,New South Wales,Building and Construction Industry Security of Payment Act 1999,10,10 business days for Payment Schedule or full claimed amount becomes statutory debt,https://liennoticeaudit.com/au/
+AU,Victoria,Building and Construction Industry Security of Payment Act 2002,10,10 business days for Payment Schedule + adjudication application window,https://liennoticeaudit.com/au/
+AU,Queensland,Building Industry Fairness (Security of Payment) Act 2017,15,15 business days for Payment Schedule + BIF Act adjudication,https://liennoticeaudit.com/au/
+AU,Western Australia,Building and Construction Industry (Security of Payment) Act 2021,15,15 business days for Payment Schedule + rapid adjudication,https://liennoticeaudit.com/au/

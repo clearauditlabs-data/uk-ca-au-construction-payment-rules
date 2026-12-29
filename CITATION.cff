@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "UK, Canada & Australia Construction Payment & Adjudication Deadlines Dataset (2026)"
+message: "If you use this dataset, please cite it using these metadata."
+type: dataset
+authors:
+  - name: "Clear Audit Labs"
+version: "2026.12"
+date-released: "2026-12-29"
+license: CC-BY-4.0
+url: "https://liennoticeaudit.com/uk/"
